@@ -1,0 +1,194 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #1a1a1a;
+    color: #fff;
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    overflow: hidden;
+    transition: background-color 0.5s ease;
+}
+
+.lamp-container {
+    position: relative;
+    width: 200px;
+    height: 300px;
+    margin-bottom: 20px;
+}
+
+.lamp-shade {
+    position: absolute;
+    top: 0;
+    left: 50px;
+    width: 100px;
+    height: 80px;
+    background-color: #fff;
+    border-radius: 50px 50px 0 0;
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.1);
+}
+
+.lamp-stand {
+    position: absolute;
+    top: 80px;
+    left: 90px;
+    width: 20px;
+    height: 150px;
+    background-color: #ccc;
+}
+
+.cord {
+    position: absolute;
+    top: 80px;
+    left: 100px;
+    width: 2px;
+    height: 100px;
+    background-color: #888;
+}
+
+.ball {
+    position: absolute;
+    top: 180px;
+    left: 95px;
+    width: 12px;
+    height: 12px;
+    background-color: gold;
+    border-radius: 50%;
+    box-shadow: 0 0 5px gold;
+}
+
+.ball-form-container {
+    position: absolute;
+    top: 180px;
+    left: 95px;
+    width: 12px;
+    height: 12px;
+    margin: 0;
+}
+
+.ball-form {
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    cursor: pointer;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+.light {
+    position: absolute;
+    top: 80px;
+    left: 0;
+    width: 200px;
+    height: 200px;
+    background: radial-gradient(circle, rgba(255, 255, 200, 0.8) 10%, rgba(255, 255, 200, 0) 80%);
+    opacity: 0;
+    pointer-events: none;
+}
+
+.light.on {
+    opacity: 1;
+}
+
+.menu {
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    font-size: 24px;
+    text-shadow: 0 0 5px rgba(255, 255, 255, 0.5);
+}
+
+.menu.on {
+    display: flex;
+}
+
+.menu a {
+    color: #fff;
+    text-decoration: none;
+    background-color: rgba(255, 255, 255, 0.1);
+    padding: 10px 20px;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+.menu a:hover {
+    background-color: rgba(255, 255, 255, 0.3);
+}
+
+.content {
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    margin-top: 20px;
+    padding: 20px;
+    background-color: rgba(0, 0, 0, 0.5);
+    border-radius: 10px;
+    max-width: 400px;
+    text-align: center;
+}
+
+.content.on {
+    display: flex;
+}
+
+input {
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    width: 200px;
+}
+
+button {
+    padding: 10px 20px;
+    background-color: gold;
+    color: #000;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#result {
+    font-size: 20px;
+    margin-top: 10px;
+}
+
+body.on {
+    background-color: #333;
+}
+
+/* Стили для 404 */
+.error-text {
+    font-size: 100px;
+    text-shadow: 0 0 10px rgba(255, 255, 200, 0.8);
+}
+
+.home-link {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #fff;
+    text-decoration: none;
+    margin-top: 20px;
+    font-size: 18px;
+    background-color: rgba(255, 255, 255, 0.1);
+    padding: 10px 20px;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+.home-link:hover {
+    background-color: rgba(255, 255, 255, 0.3);
+}
+
+.home-icon {
+    width: 20px;
+    height: 20px;
+    background-color: #fff;
+    clip-path: polygon(50% 0%, 0% 100%, 100% 100%);
+}
